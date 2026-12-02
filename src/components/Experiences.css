@@ -1,0 +1,46 @@
+
+#experiences {
+  padding: 80px 8%;
+}
+
+#experiences h2 {
+  font-size: 2.2rem;
+  margin-bottom: 35px;
+  font-weight: 700;
+}
+
+.experience-card {
+  position: relative;
+  max-width: 750px;
+  padding: 30px 35px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--accent);
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.experience-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 22px;
+  color: var(--accent);
+}
+
+.experience-card p {
+  margin-bottom: 12px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+.experience-card p:last-child {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
