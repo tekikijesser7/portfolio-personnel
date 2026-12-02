@@ -20,7 +20,7 @@ function Contact() {
 
           <a
             className="button button-light"
-            href="mailto:TON_EMAIL_ICI"
+            href="mailto:Tekikijesser7@gmail.com"
           >
             <span>✉</span> Envoyez-moi un message
             <span aria-hidden="true">↗</span>
