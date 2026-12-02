@@ -2,7 +2,7 @@ function Navbar() {
   return (
     <header className="site-header">
       <a className="brand" href="#top" aria-label="Retour en haut de la page">
-        Jihen<span>.</span>
+        Jesser<span>.</span>
       </a>
       <nav aria-label="Navigation principale">
         <a href="#about">À propos</a>
